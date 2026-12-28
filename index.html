@@ -1919,133 +1919,393 @@ a:focus-visible {
 
 </section>
 
-<!-- ABOUT PIGMENTICA -->
 
-<section class="section about-section" id="about">
 
-    <div class="about-container">
+/* ABOUT PIGMENTICA - NEW LUXURY LAYOUT */
 
-        <div class="about-image">
+.about-section {
 
-            <img src="about.jpg"
+    background: var(--burgundy);
 
-                 alt="Pigmentica Artist"
+    border-top: 1px solid rgba(201,166,107,0.2);
 
-                 loading="lazy">
+    border-bottom: 1px solid rgba(201,166,107,0.2);
 
-        </div>
+}
 
-        <div class="about-text">
+.about-heading {
 
-            <h2>About Pigmentica</h2>
+    text-align: center;
 
-            <h3>
+    max-width: 850px;
 
-                Enhancing your natural beauty.<br>
+    margin: 0 auto 50px;
 
-                Restoring your confidence.
+}
 
-            </h3>
+.about-heading h2 {
 
-            <p>
+    margin-bottom: 20px;
 
-                At Pigmentica, I believe that beauty is deeply
+}
 
-                personal. It's not about changing who you are,
+.about-heading h3 {
 
-                but enhancing what makes you uniquely you.
+    color: var(--gold);
 
-            </p>
+    font-size: clamp(26px, 3.5vw, 36px);
 
-            <p>
+    font-weight: 400;
 
-                My passion for permanent makeup and
+    line-height: 1.4;
 
-                micropigmentation comes from the desire to
+    margin: 20px 0 0;
 
-                help people feel more confident, comfortable
+}
 
-                and beautiful in their own skin.
+/* ARTIST AND APPROACH SECTIONS */
 
-            </p>
+.about-container {
 
-            <p>
+    display: grid;
 
-                I specialise in bespoke permanent makeup
+    grid-template-columns: minmax(0, 0.9fr)
 
-                for brows, lips and eyes, scalp
+                           minmax(0, 1.1fr);
 
-                micropigmentation and advanced chemical
+    align-items: start;
 
-                removal. Whether you are looking to enhance
+    gap: 55px;
 
-                your natural features, restore the appearance
+    max-width: 1100px;
 
-                of hair density or begin a fresh journey by
+    margin: 0 auto 60px;
 
-                removing unwanted permanent makeup, every
+}
 
-                treatment is thoughtfully tailored to your
+.about-image {
 
-                individual needs.
+    min-width: 0;
 
-            </p>
+}
 
-            <p>
+.about-image img {
 
-                I combine artistic precision, attention to
+    display: block;
 
-                detail and a personalised approach to
+    width: 100%;
 
-                create natural-looking, harmonious results
+    height: auto;
 
-                that complement your individual features
+    border: 1px solid var(--gold);
 
-                and lifestyle.
+    border-radius: 3px;
 
-            </p>
+}
 
-            <p>
+.about-portrait img {
 
-                At my private studio in Kettering, I aim to
+    max-width: 400px;
 
-                provide a welcoming, discreet and relaxing
+    margin: 0 auto;
 
-                environment where you feel listened to,
+}
 
-                understood and cared for throughout
+.about-text {
 
-                your journey.
+    min-width: 0;
 
-            </p>
+}
 
-            <p>
+.about-text h3 {
 
-                For me, micropigmentation is more than a
+    color: var(--gold);
 
-                beauty treatment. It's about restoring
+    font-size: clamp(28px, 3vw, 36px);
 
-                confidence, embracing individuality and
+    font-weight: 500;
 
-                making a meaningful difference in how
+    line-height: 1.3;
 
-                you feel every day.
+    margin: 0 0 25px;
 
-            </p>
+}
 
-            <p class="about-signature">
+.about-text p {
 
-                Because you deserve to wake up
+    color: var(--ivory);
 
-                confident every day.
+    font-size: 14px;
 
-            </p>
+    line-height: 1.9;
 
-        </div>
+    margin: 0 0 20px;
 
-    </div>
+}
 
-</section>
+/* MY APPROACH */
+
+.about-approach {
+
+    grid-template-columns: minmax(0, 1.1fr)
+
+                           minmax(0, 0.9fr);
+
+    align-items: center;
+
+    padding-top: 45px;
+
+    border-top: 1px solid rgba(201,166,107,0.2);
+
+}
+
+/* INSIDE PIGMENTICA */
+
+.about-studio {
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding-top: 45px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(201,166,107,0.2);
+
+}
+
+.about-studio h2 {
+
+    font-size: clamp(32px, 4vw, 44px);
+
+    margin-bottom: 15px;
+
+}
+
+.studio-subtitle {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    color: var(--gold);
+
+    font-size: 25px;
+
+    margin: 0 0 20px;
+
+}
+
+.studio-intro {
+
+    max-width: 750px;
+
+    margin: 0 auto 35px;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+}
+
+/* STUDIO PHOTO GALLERY */
+
+.studio-gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+}
+
+.studio-gallery figure {
+
+    margin: 0;
+
+    min-width: 0;
+
+}
+
+.studio-gallery img {
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 4 / 5;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 3px;
+
+}
+
+.studio-gallery figcaption {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    color: var(--gold);
+
+    font-size: 21px;
+
+    line-height: 1.4;
+
+    margin-top: 12px;
+
+}
+
+/* PERSONAL SIGNATURE */
+
+.about-closing {
+
+    max-width: 750px;
+
+    margin: 45px auto 0;
+
+    text-align: center;
+
+}
+
+.about-closing p {
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+}
+
+.about-closing .about-signature {
+
+    font-family: 'Oooh Baby', cursive;
+
+    font-size: clamp(28px, 4vw, 38px);
+
+    color: var(--gold);
+
+    line-height: 1.5;
+
+    margin: 25px 0;
+
+}
+
+/* ABOUT CONSULTATION BUTTON */
+
+.about-booking {
+
+    text-align: center;
+
+    margin-top: 30px;
+
+}
+
+.about-booking h3 {
+
+    color: var(--gold);
+
+    font-size: 32px;
+
+    margin: 0 0 20px;
+
+}
+
+.about-booking .consult-btn {
+
+    background: var(--gold);
+
+    color: var(--burgundy);
+
+}
+
+.about-booking .consult-btn:hover {
+
+    background: transparent;
+
+    color: var(--gold);
+
+}
+
+/* ABOUT - TABLET AND MOBILE */
+
+@media (max-width: 768px) {
+
+    .about-heading {
+
+        margin-bottom: 35px;
+
+    }
+
+    .about-container,
+
+    .about-approach {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        margin-bottom: 40px;
+
+    }
+
+    .about-text {
+
+        text-align: center;
+
+    }
+
+    .about-text h3 {
+
+        margin-bottom: 20px;
+
+    }
+
+    .about-image img {
+
+        max-width: 450px;
+
+        margin: 0 auto;
+
+    }
+
+    .about-approach,
+
+    .about-studio {
+
+        padding-top: 35px;
+
+    }
+
+    .studio-gallery {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        max-width: 500px;
+
+        margin: 0 auto;
+
+    }
+
+    .studio-gallery img {
+
+        aspect-ratio: auto;
+
+        height: auto;
+
+    }
+
+    .about-closing {
+
+        margin-top: 35px;
+
+    }
+
+}
 
 <!-- PRICES -->
 
