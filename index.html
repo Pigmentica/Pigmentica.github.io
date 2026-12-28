@@ -1187,6 +1187,93 @@ a:focus-visible {
     }
 
 }
+    /* MATCHING BOOKING BUTTONS */
+
+.booking-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    gap: 15px;
+
+    margin-top: 20px;
+
+}
+
+.booking-actions .consult-btn {
+
+    min-width: 220px;
+
+    text-align: center;
+
+    padding: 14px 20px;
+
+    flex-basis: auto;
+
+}
+
+.booking-actions .appointment-btn {
+
+    background: #C9A66B;
+
+    color: #350E1C;
+
+}
+
+.booking-actions .appointment-btn:hover {
+
+    background: #F8F1E7;
+
+    color: #350E1C;
+
+}
+
+/* NAVIGATION BOOKING BUTTONS */
+
+.menu {
+
+    justify-content: center;
+
+}
+
+.menu .booking-actions {
+
+    flex-basis: 100%;
+
+    margin-top: 0;
+
+}
+
+/* MOBILE PHONES */
+
+@media (max-width: 540px) {
+
+    .booking-actions {
+
+        flex-direction: column;
+
+        max-width: 300px;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+    }
+
+    .booking-actions .consult-btn {
+
+        width: 100%;
+
+        min-width: 0;
+
+    }
+
+}
 </style>
 
 </head>
@@ -1203,15 +1290,29 @@ a:focus-visible {
 
     </a>
 
-    <nav class="menu" aria-label="Main navigation">
+ <nav class="menu" aria-label="Main navigation">
 
-        <a href="#about">About</a>
+    <a href="#about">About</a>
 
-        <a href="#treatments">Treatments</a>
+    <a href="#treatments">Treatments</a>
 
-        <a href="#prices">Prices</a>
+    <a href="#prices">Prices</a>
 
-        <a href="#contact">Contact</a>
+    <a href="#contact">Contact</a>
+
+    <div class="booking-actions">
+
+        <a href="https://pigmentica.square.site/"
+
+           class="consult-btn appointment-btn"
+
+           target="_blank"
+
+           rel="noopener noreferrer">
+
+            Book an Appointment
+
+        </a>
 
         <a href="https://wa.me/447550012000"
 
@@ -1220,18 +1321,10 @@ a:focus-visible {
             Book Free Consultation
 
         </a>
-<a href="https://pigmentica.square.site/"
 
-   class="consult-btn"
+    </div>
 
-   target="_blank"
-
-   rel="noopener noreferrer">
-
-   Book an Appointment
-
-</a>
-    </nav>
+</nav>
 
 </header>
 
@@ -1663,16 +1756,31 @@ a:focus-visible {
 
     </p>
 
-    <a href="https://wa.me/447550012000"
+    <div class="booking-actions">
 
-       class="consult-btn">
+        <a href="https://pigmentica.square.site/"
 
-        Book Free Consultation
+           class="consult-btn appointment-btn"
 
-    </a>
+           target="_blank"
+
+           rel="noopener noreferrer">
+
+            Book an Appointment
+
+        </a>
+
+        <a href="https://wa.me/447550012000"
+
+           class="consult-btn">
+
+            Book Free Consultation
+
+        </a>
+
+    </div>
 
 </section>
-
 <!-- FOOTER -->
 
 <footer class="footer" id="contact">
