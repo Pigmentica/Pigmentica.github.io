@@ -1334,6 +1334,289 @@ a:focus-visible {
     color: #C9A66B;
 
 }
+    
+
+/* FINAL LUXURY PRICE LIST */
+
+.prices-section .gold-divider {
+
+    display: none;
+
+}
+
+.price-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 35px;
+
+    max-width: 1150px;
+
+    margin: 40px auto;
+
+    align-items: start;
+
+    text-align: left;
+
+}
+
+.price-column,
+
+.price-column + .price-column {
+
+    background: #471724;
+
+    border: 1px solid rgba(201,166,107,0.5);
+
+    border-radius: 2px;
+
+    padding: 30px 25px;
+
+    min-width: 0;
+
+}
+
+/* MAIN PRICE HEADINGS */
+
+.price-column h3 {
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 26px;
+
+    font-weight: 500;
+
+    color: #C9A66B;
+
+    text-align: center;
+
+    line-height: 1.4;
+
+    margin: 0 0 25px;
+
+    letter-spacing: 0.5px;
+
+}
+
+.price-column h3::after {
+
+    content: none;
+
+    display: none;
+
+}
+
+.price-column .price-main-heading {
+
+    min-height: 75px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+/* TREATMENT CATEGORIES */
+
+.price-category {
+
+    color: #C9A66B;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    margin: 22px 0 8px;
+
+}
+
+/* INDIVIDUAL TREATMENT PRICES */
+
+.price-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 15px;
+
+    padding: 13px 0;
+
+    border-bottom: 1px solid rgba(201,166,107,0.18);
+
+    font-size: 13px;
+
+    color: #F8F1E7;
+
+    line-height: 1.7;
+
+}
+
+.price-amount {
+
+    color: #C9A66B;
+
+    white-space: nowrap;
+
+    font-weight: 500;
+
+}
+
+.touch-up-note {
+
+    display: block;
+
+    font-size: 11px;
+
+    font-style: italic;
+
+    color: #CBB6A0;
+
+    margin-top: 3px;
+
+    font-weight: 300;
+
+}
+
+/* ADVANCED CHEMICAL REMOVAL */
+
+.price-column .removal-heading {
+
+    margin-top: 30px;
+
+    margin-bottom: 15px;
+
+    font-size: 24px;
+
+    border-top: 1px solid rgba(201,166,107,0.3);
+
+    padding-top: 25px;
+
+}
+
+/* SMP PAYMENT INFORMATION */
+
+.price-column .payment-heading {
+
+    color: #C9A66B;
+
+    font-family: 'Montserrat', sans-serif;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    text-align: left;
+
+    margin: 25px 0 12px;
+
+}
+
+.prices-section .price-note {
+
+    font-size: 12px;
+
+    color: #CBB6A0;
+
+    line-height: 1.8;
+
+    font-weight: 300;
+
+    margin: 10px 0 15px;
+
+}
+
+.prices-section .consultation-note {
+
+    color: #B5A08B;
+
+    font-size: 11px;
+
+    font-style: italic;
+
+    margin: 18px 0 0;
+
+}
+
+/* BOOKING INFORMATION */
+
+.booking-information {
+
+    max-width: 1150px;
+
+    margin: 30px auto 0;
+
+    padding-top: 20px;
+
+    text-align: center;
+
+}
+
+.booking-information h3 {
+
+    color: #C9A66B;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
+
+    margin: 0 0 10px;
+
+}
+
+/* MOBILE PRICE LIST */
+
+@media (max-width: 680px) {
+
+    .price-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+        margin-top: 25px;
+
+    }
+
+    .price-column,
+
+    .price-column + .price-column {
+
+        padding: 25px 20px;
+
+    }
+
+    .price-column .price-main-heading {
+
+        min-height: 0;
+
+    }
+
+    .price-column h3 {
+
+        font-size: 25px;
+
+    }
+
+    .price-item {
+
+        font-size: 13px;
+
+    }
+
+}
 </style>
 
 </head>
@@ -1768,35 +2051,321 @@ a:focus-visible {
 
 <section class="section prices-section" id="prices">
 
-    <p class="section-label">
-
-        Your Personalised Beauty Journey
-
-    </p>
-
     <h2>Treatment Prices</h2>
 
-    <div class="gold-divider">
+    <div class="price-grid">
 
-        <span>◆</span>
+        <!-- LEFT COLUMN: SPMU -->
+
+        <div class="price-column">
+
+            <h3 class="price-main-heading">
+
+                SEMI-PERMANENT MAKEUP (SPMU)
+
+            </h3>
+
+            <!-- BROWS -->
+
+            <div class="price-category">
+
+                Brows
+
+            </div>
+
+            <div class="price-item">
+
+                <div>
+
+                    Powder Brows
+
+                    <span class="touch-up-note">
+
+                        Includes 4–8 week touch-up
+
+                    </span>
+
+                </div>
+
+                <span class="price-amount">£195</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <div>
+
+                    Combination Brows
+
+                    <span class="touch-up-note">
+
+                        Includes 4–8 week touch-up
+
+                    </span>
+
+                </div>
+
+                <span class="price-amount">£195</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <div>
+
+                    Hyper-Realism / Hair Stroke Brows
+
+                    <span class="touch-up-note">
+
+                        Includes 4–8 week touch-up
+
+                    </span>
+
+                </div>
+
+                <span class="price-amount">£225</span>
+
+            </div>
+
+            <!-- LIPS -->
+
+            <div class="price-category">
+
+                Lips
+
+            </div>
+
+            <div class="price-item">
+
+                <div>
+
+                    Lip Blush
+
+                    <span class="touch-up-note">
+
+                        Includes 4–8 week touch-up
+
+                    </span>
+
+                </div>
+
+                <span class="price-amount">£195</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <div>
+
+                    Lip Neutralisation
+
+                    <span class="touch-up-note">
+
+                        Includes 4–8 week touch-up
+
+                    </span>
+
+                </div>
+
+                <span class="price-amount">£195</span>
+
+            </div>
+
+            <!-- EYES -->
+
+            <div class="price-category">
+
+                Eyes
+
+            </div>
+
+            <div class="price-item">
+
+                <div>
+
+                    Lash Enhancement
+
+                    <span class="touch-up-note">
+
+                        Includes 4–8 week touch-up
+
+                    </span>
+
+                </div>
+
+                <span class="price-amount">£125</span>
+
+            </div>
+
+            <!-- ADVANCED CHEMICAL REMOVAL -->
+
+            <h3 class="removal-heading">
+
+                ADVANCED CHEMICAL REMOVAL
+
+            </h3>
+
+            <div class="price-item">
+
+                <span>Per session</span>
+
+                <span class="price-amount">£35</span>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN: SMP -->
+
+        <div class="price-column">
+
+            <h3 class="price-main-heading">
+
+                SCALP MICROPIGMENTATION (SMP)
+
+            </h3>
+
+            <div class="price-item">
+
+                <span>Hairline Restoration</span>
+
+                <span class="price-amount">£265</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <span>Crown Restoration</span>
+
+                <span class="price-amount">£415</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <span>Hair Density Enhancement</span>
+
+                <span class="price-amount">£490</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <span>Partial Scalp Micropigmentation</span>
+
+                <span class="price-amount">£640</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <span>Full Scalp Micropigmentation</span>
+
+                <span class="price-amount">£900</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <span>Scar Camouflage</span>
+
+                <span class="price-amount">From £75</span>
+
+            </div>
+
+            <div class="price-item">
+
+                <span>SMP Colour Refresh</span>
+
+                <span class="price-amount">£250</span>
+
+            </div>
+
+            <!-- SMP TREATMENT AND PAYMENT PLAN -->
+
+            <h3 class="payment-heading">
+
+                TREATMENT &amp; PAYMENT PLAN
+
+            </h3>
+
+            <p class="price-note">
+
+                Please note that a full scalp
+
+                micropigmentation treatment consists
+
+                of four sessions.
+
+            </p>
+
+            <p class="price-note">
+
+                For your convenience, payments can be
+
+                spread across the first three sessions,
+
+                with the fourth session being complimentary.
+
+            </p>
+
+            <p class="consultation-note">
+
+                Final pricing and your personalised
+
+                treatment plan will be confirmed during
+
+                your complimentary private consultation.
+
+            </p>
+
+        </div>
 
     </div>
 
-    <p>
+    <!-- BOOKING INFORMATION -->
 
-        Get in touch for pricing and personalised
+    <div class="booking-information">
 
-        treatment recommendations.
+        <h3>
 
-    </p>
+            Complimentary Private Consultations
 
-    <a href="https://wa.me/447550012000"
+        </h3>
 
-       class="consult-btn">
+        <p class="price-note">
 
-        Enquire About Prices
+            A deposit is required to secure
 
-    </a>
+            your treatment appointment.
+
+        </p>
+
+        <div class="booking-actions">
+
+            <a href="https://pigmentica.square.site/"
+
+               class="consult-btn appointment-btn"
+
+               target="_blank"
+
+               rel="noopener noreferrer">
+
+                Book an Appointment
+
+            </a>
+
+            <a href="https://wa.me/447550012000"
+
+               class="consult-btn">
+
+                Book Free Consultation
+
+            </a>
+
+        </div>
+
+    </div>
 
 </section>
 
