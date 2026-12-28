@@ -1048,7 +1048,145 @@ a:focus-visible {
     }
 
 }
+/* COMPACT LUXURY FOOTER */
 
+.footer {
+
+    padding: 45px 6% 25px;
+
+}
+
+.footer-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    align-items: start;
+
+    gap: 30px;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+.footer-col {
+
+    min-width: 0;
+
+    text-align: left;
+
+}
+
+.footer-col h3 {
+
+    font-size: 27px;
+
+    line-height: 1.2;
+
+    margin: 0 0 22px;
+
+}
+
+.footer-col p {
+
+    font-size: 13px;
+
+    margin: 6px 0;
+
+}
+
+/* SMALLER GOOGLE MAP */
+
+.footer iframe {
+
+    width: 100%;
+
+    max-width: 280px;
+
+    height: 140px;
+
+    margin-top: 15px;
+
+}
+
+/* SMALLER QR CODE */
+
+.qr-code {
+
+    width: 100px;
+
+    height: 100px;
+
+    object-fit: contain;
+
+}
+
+.qr-section {
+
+    margin-top: 18px;
+
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.socials {
+
+    gap: 15px;
+
+    margin-top: 18px;
+
+}
+
+.socials img {
+
+    width: 24px;
+
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+
+    margin-top: 30px;
+
+    padding-top: 20px;
+
+}
+
+/* MOBILE FOOTER */
+
+@media (max-width: 600px) {
+
+    .footer-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+    }
+
+    .footer-col {
+
+        text-align: center;
+
+    }
+
+    .socials {
+
+        justify-content: center;
+
+    }
+
+    .footer iframe {
+
+        max-width: 300px;
+
+    }
+
+}
 </style>
 
 </head>
