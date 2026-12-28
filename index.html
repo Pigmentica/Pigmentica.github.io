@@ -1,93 +1,96 @@
+
+
 <!DOCTYPE html>
 
 <html lang="en">
 
 <head>
 
-<link href="https://fonts.googleapis.com/css2?family=Allura&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <meta charset="UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Pigmentica</title>
+<title>Pigmentica | Permanent Makeup & Micropigmentation</title>
+
+<meta name="description" content="Pigmentica - Permanent makeup, scalp micropigmentation and advanced chemical removal in Kettering, Northamptonshire.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Allura&display=swap" rel="stylesheet">
 
 <style>
 
-/* GENERAL */
+/* LUXURY COLOUR PALETTE */
+
+:root {
+
+    --burgundy: #350E1C;
+
+    --wine: #501D2E;
+
+    --gold: #C9A66B;
+
+    --ivory: #F8F1E7;
+
+    --rose: #D5B5BC;
+
+    --dark: #250A14;
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+    scroll-padding-top: 180px;
+
+}
 
 body {
 
-   margin: 0;
+    margin: 0;
 
-   font-family: 'Open Sans', sans-serif;
+    background-color: var(--burgundy);
 
-   color: white;
+    color: var(--ivory);
 
-}
-   p {
+    font-family: 'Montserrat', sans-serif;
 
-   font-weight: 300;
+    font-weight: 400;
 
-}
-   .about-text strong {
-      font-weight: 600;
-
-}
-   .gold-text {
-
-  background: linear-gradient(
-
-    45deg,
-
-    #b8962e,
-
-    #d4af37,
-
-    #fff3b0,
-
-    #d4af37,
-
-    #b8962e
-
-  );
-
-  -webkit-background-clip: text;
-
-  -webkit-text-fill-color: transparent;
+    line-height: 1.8;
 
 }
 
-/* VIDEO BACKGROUND */
+a {
 
-.video-bg {
-
-   position: fixed;
-
-   top: 0;
-
-   left: 0;
-
-   width: 100%;
-
-   height: 100%;
-
-   object-fit: cover;
-
-   z-index: -2;
+    color: var(--gold);
 
 }
 
-.overlay {
+p {
 
-   position: fixed;
+    font-size: 14px;
 
-   width: 100%;
+    line-height: 1.9;
 
-   height: 100%;
+}
 
-   background: rgba(30, 0, 0, 0.35);
+h1, h2, h3 {
 
-   z-index: -1;
+    font-family: 'Cormorant Garamond', serif;
+
+    font-weight: 500;
+
+}
+
+.gold-text {
+
+    color: var(--gold);
 
 }
 
@@ -95,57 +98,111 @@ body {
 
 .header {
 
-   display: flex;
+    display: flex;
 
-   align-items: center;
+    align-items: center;
 
-   gap: 40px;
+    justify-content: space-between;
 
-   padding: 20px;
+    gap: 30px;
 
-   position: sticky;
+    padding: 18px 6%;
 
-   top: 0;
+    position: sticky;
 
-   background: rgba(60, 0, 0, 0.7);
+    top: 0;
 
-   backdrop-filter: blur(6px);
+    z-index: 100;
+
+    background: rgba(53, 14, 28, 0.97);
+
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid rgba(201, 166, 107, 0.3);
 
 }
 
 .logo img {
 
-   width: 80px;
+    width: 85px;
 
-   border-radius: 50%;
+    border-radius: 50%;
+
+    display: block;
+
+}
+
+.menu {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 25px;
 
 }
 
 .menu a {
 
-   margin-right: 20px;
+    color: var(--ivory);
 
-   color: gold;
+    text-decoration: none;
 
-   text-decoration: none;
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    transition: color 0.3s ease;
 
 }
 
-/* BUTTON */
+.menu a:hover {
 
-.consult-btn {
+    color: var(--gold);
 
-   padding: 10px 22px;
+}
 
-   border: 2px solid gold;
+/* LUXURY BUTTONS */
 
-   border-radius: 30px;
+.consult-btn,
 
-   color: gold;
+.menu .consult-btn {
 
-   text-decoration: none;
+    display: inline-block;
 
-   font-weight: bold;
+    padding: 14px 25px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 2px;
+
+    color: var(--gold);
+
+    background: transparent;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    transition: all 0.3s ease;
+
+}
+
+.consult-btn:hover,
+
+.menu .consult-btn:hover {
+
+    background: var(--gold);
+
+    color: var(--burgundy);
 
 }
 
@@ -153,99 +210,111 @@ body {
 
 .hero {
 
-   text-align: center;
+    text-align: center;
 
-   padding: 40px 20px;
+    padding: 100px 20px 90px;
+
+    background: radial-gradient(
+
+        ellipse at top,
+
+        #501D2E 0%,
+
+        #350E1C 70%
+
+    );
+
+}
+
+.hero-label {
+
+    color: var(--gold);
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
 
 }
 
 .hero h1 {
 
-   font-size: 48px;
+    font-size: clamp(42px, 9vw, 88px);
 
-   letter-spacing: 4px;
+    color: var(--gold);
 
-   background: linear-gradient(45deg, #d4af37, #fff3b0, #d4af37);
+    font-weight: 500;
 
-   -webkit-background-clip: text;
+    letter-spacing: clamp(4px, 1.2vw, 12px);
 
-   -webkit-text-fill-color: transparent;
+    margin: 15px 0;
+
+    line-height: 1.2;
 
 }
 
 .hero-tagline {
 
-   font-family: 'Allura', cursive;
+    font-family: 'Allura', cursive;
 
-   font-size: 44px;
+    font-size: clamp(32px, 5vw, 52px);
 
-   color: #f5e6c8;
+    color: var(--ivory);
 
-   margin-top: 15px;
-
-   letter-spacing: 1px;
-
-   opacity: 0;
-
-   transform: translateY(20px);
-
-   animation: handwritingReveal 1.8s ease forwards;
-
-}
-   .hero-tagline {
-
-   letter-spacing: 1px;
-
-   text-shadow: 0 0 8px rgba(255, 230, 200, 0.3);
+    margin: 20px 0;
 
 }
 
-@keyframes handwritingReveal {
+.hero-description {
 
-   to {
+    max-width: 620px;
 
-      opacity: 1;
+    margin: 20px auto 35px;
 
-      transform: translateY(0);
+    color: var(--rose);
 
-   }
-
-}
-   .handwriting-svg {
-
-   width: 100%;
-
-   max-width: 700px;
+    font-size: 14px;
 
 }
 
-.handwriting-path {
+/* DECORATIVE GOLD DIVIDER */
 
-   fill: none;
+.gold-divider {
 
-   stroke: #f5e6c8;
+    display: flex;
 
-   stroke-width: 2.5;
+    align-items: center;
 
-   stroke-linecap: round;
+    justify-content: center;
 
-   stroke-linejoin: round;
+    gap: 12px;
 
-   stroke-dasharray: 2000;
+    width: 180px;
 
-   stroke-dashoffset: 2000;
-
-   animation: drawText 4s ease forwards;
+    margin: 25px auto;
 
 }
 
-@keyframes drawText {
+.gold-divider::before,
 
-   to {
+.gold-divider::after {
 
-      stroke-dashoffset: 0;
+    content: "";
 
-   }
+    height: 1px;
+
+    background: var(--gold);
+
+    flex: 1;
+
+}
+
+.gold-divider span {
+
+    color: var(--gold);
+
+    font-size: 12px;
 
 }
 
@@ -253,91 +322,343 @@ body {
 
 .section {
 
-   padding: 40px 20px;
+    padding: 80px 6%;
 
 }
 
 .section h2 {
 
-   text-align: center;
+    text-align: center;
+
+    font-size: clamp(36px, 5vw, 52px);
+
+    color: var(--gold);
+
+    margin: 0 0 10px;
+
+    line-height: 1.2;
 
 }
 
-/* TREATMENTS */
+.section-label {
+
+    text-align: center;
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    text-transform: uppercase;
+
+}
+
+.section-subtitle {
+
+    text-align: center;
+
+    color: var(--rose);
+
+    margin-bottom: 40px;
+
+}
+
+/* SIGNATURE TREATMENTS */
 
 .treatments {
 
-   display: flex;
+    display: grid;
 
-   overflow-x: auto;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
 
-   gap: 20px;
+    gap: 25px;
 
-   padding: 20px;
+    max-width: 1150px;
+
+    margin: 40px auto 0;
 
 }
 
 .card {
 
-   min-width: 260px;
+    grid-column: span 2;
 
-   border-radius: 20px;
+    display: block;
 
-   overflow: hidden;
+    background: var(--wine);
+
+    border: 1px solid rgba(201, 166, 107, 0.45);
+
+    border-radius: 3px;
+
+    overflow: hidden;
+
+    text-decoration: none;
+
+    color: var(--ivory);
+
+    transition: transform 0.35s ease,
+
+                border-color 0.35s ease;
+
+}
+
+.card:nth-child(4) {
+
+    grid-column: 2 / span 2;
+
+}
+
+.card:nth-child(5) {
+
+    grid-column: 4 / span 2;
+
+}
+
+.card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: var(--gold);
+
+}
+
+.card-image {
+
+    overflow: hidden;
+
+    aspect-ratio: 4 / 3;
+
+    background: var(--dark);
 
 }
 
 .card img {
 
-   width: 100%;
+    width: 100%;
 
-   border-radius: 20px;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.6s ease;
+
+}
+
+.card:hover img {
+
+    transform: scale(1.05);
+
+}
+
+.card-content {
+
+    text-align: center;
+
+    padding: 24px 15px;
+
+}
+
+.card h3 {
+
+    color: var(--gold);
+
+    font-size: 29px;
+
+    margin: 0 0 10px;
+
+    line-height: 1.2;
+
+}
+
+.card p {
+
+    color: var(--rose);
+
+    font-size: 12px;
+
+    margin: 0 0 15px;
+
+}
+
+.card-link {
+
+    color: var(--gold);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    text-transform: uppercase;
+
+}
+
+/* TEMPORARY IMAGE PLACEHOLDERS */
+
+.image-placeholder {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    height: 100%;
+
+    padding: 20px;
+
+    background: linear-gradient(
+
+        135deg,
+
+        #501D2E,
+
+        #250A14
+
+    );
+
+    color: var(--gold);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 28px;
 
 }
 
 /* ABOUT */
 
+.about-section {
+
+    background: var(--wine);
+
+    border-top: 1px solid rgba(201, 166, 107, 0.2);
+
+    border-bottom: 1px solid rgba(201, 166, 107, 0.2);
+
+}
+
 .about-container {
 
-  display: flex;
+    display: flex;
 
-  align-items: center;
+    align-items: center;
 
-  justify-content: space-between;
+    gap: 70px;
 
-  gap: 60px;
+    max-width: 1100px;
 
-  max-width: 1100px;
-
-  margin: auto;
-
-  flex-wrap: nowrap; /* IMPORTANT: stops stacking */
+    margin: auto;
 
 }
 
 .about-image {
 
-  flex: 1;
+    flex: 1;
 
 }
 
 .about-image img {
 
-  width: 100%;
+    width: 100%;
 
-  max-width: 420px; /* slightly bigger */
+    max-width: 450px;
 
-  border-radius: 20px;
+    border-radius: 3px;
+
+    border: 1px solid var(--gold);
+
+    display: block;
 
 }
 
 .about-text {
 
-  flex: 1;
+    flex: 1;
 
-  max-width: 520px;
+    max-width: 550px;
 
-  text-align: left;
+}
+
+.about-text h2 {
+
+    text-align: left;
+
+    margin-bottom: 25px;
+
+}
+
+.about-text strong {
+
+    color: var(--gold);
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 25px;
+
+    font-weight: 600;
+
+}
+
+.about-text p {
+
+    color: var(--ivory);
+
+}
+
+/* PRICES */
+
+.prices-section {
+
+    text-align: center;
+
+}
+
+.prices-section p {
+
+    color: var(--rose);
+
+    margin-bottom: 30px;
+
+}
+
+/* CONSULTATION */
+
+.consultation-section {
+
+    text-align: center;
+
+    background: var(--wine);
+
+    padding: 65px 20px;
+
+    border-top: 1px solid rgba(201, 166, 107, 0.3);
+
+    border-bottom: 1px solid rgba(201, 166, 107, 0.3);
+
+}
+
+.consultation-section h2 {
+
+    color: var(--gold);
+
+    font-size: clamp(32px, 5vw, 45px);
+
+    margin: 0 0 15px;
+
+}
+
+.consultation-section p {
+
+    color: var(--rose);
+
+    max-width: 600px;
+
+    margin: 0 auto 30px;
 
 }
 
@@ -345,185 +666,323 @@ body {
 
 .footer {
 
-  background: rgba(20, 0, 0, 0.9);
+    background: var(--dark);
 
-  padding: 50px 20px 20px;
+    padding: 60px 6% 25px;
 
 }
 
 .footer-container {
 
-  display: flex;
+    display: flex;
 
-  justify-content: space-between;
+    justify-content: space-between;
 
-  max-width: 1000px;
+    max-width: 1100px;
 
-  margin: auto;
+    margin: auto;
 
-  flex-wrap: wrap;
+    flex-wrap: wrap;
 
-  gap: 40px;
+    gap: 40px;
+
+}
+
+.footer-col {
+
+    flex: 1;
+
+    min-width: 240px;
 
 }
 
 .footer-col h3 {
 
+    font-size: 30px;
+
+    color: var(--gold);
+
+    margin-top: 0;
+
+}
+
+.footer-col p {
+
+    color: var(--rose);
+
+    margin: 8px 0;
+
+}
+
+.footer-col a {
+
+    color: var(--gold);
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+
+}
+
+.footer iframe {
+
+    width: 100%;
+
+    height: 180px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 3px;
+
+    margin-top: 15px;
+
 }
 
 .socials {
 
-  display: flex;
+    display: flex;
 
-  gap: 12px;
+    gap: 18px;
 
-  margin-top: 10px;
+    margin-top: 20px;
 
 }
 
 .socials img {
 
-  width: 26px;
+    width: 28px;
+
+    transition: transform 0.3s ease;
 
 }
 
-/* QR FIX */
+.socials a:hover img {
+
+    transform: scale(1.1);
+
+}
 
 .qr-section {
 
-  margin-top: 20px;
-
-  text-align: center;
+    margin-top: 25px;
 
 }
 
 .qr-code {
 
-  width: 160px;
+    width: 140px;
 
-  height: 160px;
+    height: 140px;
 
-  object-fit: contain;
+    object-fit: contain;
 
-  border-radius: 12px;
+    border-radius: 3px;
 
 }
-
-/* COPYRIGHT */
 
 .footer-bottom {
 
-  text-align: center;
+    text-align: center;
 
-  margin-top: 30px;
+    margin-top: 45px;
 
-  opacity: 0.6;
+    padding-top: 25px;
 
-  font-size: 14px;
+    border-top: 1px solid rgba(201, 166, 107, 0.25);
+
+    color: var(--rose);
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
 
 }
-   @media (max-width: 768px) {
 
-  .about-container {
+a:focus-visible {
 
-    flex-direction: column;
+    outline: 2px solid var(--ivory);
 
-    text-align: center;
+    outline-offset: 5px;
 
-  }
+}
 
-  .about-text {
-
-    align-items: center;
-
-    text-align: center;
-
-  }
-   /* MOBILE FIX */
+/* MOBILE DESIGN */
 
 @media (max-width: 768px) {
 
-  .header {
+    .header {
 
-    flex-direction: column;
+        position: relative;
 
-    align-items: center;
+        flex-direction: column;
 
-    gap: 10px;
+        gap: 15px;
 
-  }
+        padding: 20px;
 
-  .menu {
+    }
 
-    display: flex;
+    .logo img {
 
-    flex-wrap: wrap;
+        width: 70px;
 
-    justify-content: center;
+    }
 
-    gap: 10px;
+    .menu {
 
-  }
+        justify-content: center;
 
-  .menu a {
+        gap: 15px;
 
-    font-size: 14px;
+    }
 
-    margin: 5px;
+    .menu a {
 
-  }
+        font-size: 11px;
 
-  .consult-btn {
+    }
 
-    padding: 8px 16px;
+    .menu .consult-btn {
 
-    font-size: 14px;
+        flex-basis: 100%;
 
-  }
+        text-align: center;
 
-  .hero h1 {
+    }
 
-    font-size: 32px;
+    .hero {
 
-  }
+        padding: 65px 20px;
 
-  .hero-tagline {
+    }
 
-    font-size: 22px;
+    .section {
 
-  }
+        padding: 55px 20px;
 
-  .treatments {
+    }
 
-    flex-direction: column;
+    .treatments {
 
-    align-items: center;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
 
-  }
+        gap: 18px;
 
-  .card {
+    }
 
-    width: 90%;
+    .card,
 
-  }
+    .card:nth-child(4),
 
-  .about-container {
+    .card:nth-child(5) {
 
-    flex-direction: column;
+        grid-column: auto;
 
-    text-align: center;
+    }
 
-  }
+    .card:nth-child(5) {
 
-  .about-text {
+        grid-column: 1 / -1;
 
-    align-items: center;
+        width: calc(50% - 9px);
 
-    text-align: center;
+        justify-self: center;
 
-  }
+    }
 
-}   
+    .card h3 {
+
+        font-size: 24px;
+
+    }
+
+    .about-container {
+
+        flex-direction: column;
+
+        gap: 35px;
+
+    }
+
+    .about-text {
+
+        text-align: center;
+
+    }
+
+    .about-text h2 {
+
+        text-align: center;
+
+    }
+
+    .footer-container {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    .socials {
+
+        justify-content: center;
+
+    }
+
+    .footer-col {
+
+        min-width: 0;
+
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .treatments {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .card:nth-child(5) {
+
+        width: 100%;
+
+        grid-column: auto;
+
+    }
+
+    .card h3 {
+
+        font-size: 30px;
+
+    }
+
+    .hero-label {
+
+        letter-spacing: 2px;
+
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *, *::before, *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+    }
 
 }
 
@@ -533,213 +992,519 @@ body {
 
 <body>
 
-<video autoplay muted loop playsinline class="video-bg">
-
-   <source src="background.mp4" type="video/mp4">
-
-</video>
-
-<div class="overlay"></div>
-
 <!-- HEADER -->
 
-<div class="header">
+<header class="header">
 
-   <div class="logo">
+    <a href="#" class="logo">
 
-       <img src="logo.png">
+        <img src="logo.png" alt="Pigmentica logo">
 
-   </div>
+    </a>
 
-   <div class="menu">
+    <nav class="menu" aria-label="Main navigation">
 
-     <a href="#about">About</a>
+        <a href="#about">About</a>
 
-     <a href="#treatments">Treatments</a>
+        <a href="#treatments">Treatments</a>
 
-     <a href="#prices">Prices</a>
+        <a href="#prices">Prices</a>
 
-     <a href="#contact">Contact</a>
+        <a href="#contact">Contact</a>
 
-     <a href="https://wa.me/447550012000" class="consult-btn">
+        <a href="https://wa.me/447550012000"
 
-        Book Free Consultation
+           class="consult-btn">
 
-     </a>
+            Book Free Consultation
 
-   </div>
+        </a>
 
-</div>
+    </nav>
+
+</header>
 
 <!-- HERO -->
 
-<div class="hero">
+<section class="hero">
 
-  <h1>PIGMENTICA</h1>
+    <div class="hero-label">
 
-  <p class="hero-tagline">
+        Permanent Makeup & Micropigmentation
 
-    Wake up confident every day!
+    </div>
 
-  </p>
+    <h1>PIGMENTICA</h1>
 
-</div>
+    <div class="gold-divider">
 
-<!-- TREATMENTS -->
+        <span>◆</span>
 
-<div class="section" id="treatments">
+    </div>
 
-   <h2 class="gold-text">Choose Your Treatment</h2>
+    <p class="hero-tagline">
 
-   <div class="treatments">
+        Timeless Beauty. Effortless Confidence.
 
-       <a href="brows.html" class="card"><img src="brows.jpg"></a>
+    </p>
 
-       <a href="lips.html" class="card"><img src="lips.jpg"></a>
+    <p class="hero-description">
 
-       <a href="eyes.html" class="card"><img src="eyes.jpg"></a>
+        Bespoke permanent makeup and micropigmentation,
 
-   </div>
+        designed to enhance your natural beauty with
 
-</div>
+        precision, artistry and elegance.
+
+    </p>
+
+    <a href="https://wa.me/447550012000"
+
+       class="consult-btn">
+
+        Book Your Private Consultation
+
+    </a>
+
+</section>
+
+<!-- SIGNATURE TREATMENTS -->
+
+<section class="section" id="treatments">
+
+    <p class="section-label">
+
+        The Art of Beauty
+
+    </p>
+
+    <h2>Signature Treatments</h2>
+
+    <div class="gold-divider">
+
+        <span>◆</span>
+
+    </div>
+
+    <p class="section-subtitle">
+
+        Precision. Artistry. Individual beauty.
+
+    </p>
+
+    <div class="treatments">
+
+        <!-- BROWS -->
+
+        <a href="brows.html" class="card">
+
+            <div class="card-image">
+
+                <img src="brows.jpg"
+
+                     alt="Permanent eyebrow makeup"
+
+                     loading="lazy">
+
+            </div>
+
+            <div class="card-content">
+
+                <h3>Brows</h3>
+
+                <p>Beautifully defined brows.</p>
+
+                <span class="card-link">
+
+                    Discover More
+
+                </span>
+
+            </div>
+
+        </a>
+
+        <!-- LIPS -->
+
+        <a href="lips.html" class="card">
+
+            <div class="card-image">
+
+                <img src="lips.jpg"
+
+                     alt="Lip blush permanent makeup"
+
+                     loading="lazy">
+
+            </div>
+
+            <div class="card-content">
+
+                <h3>Lips</h3>
+
+                <p>Soft colour and definition.</p>
+
+                <span class="card-link">
+
+                    Discover More
+
+                </span>
+
+            </div>
+
+        </a>
+
+        <!-- EYES -->
+
+        <a href="eyes.html" class="card">
+
+            <div class="card-image">
+
+                <img src="eyes.jpg"
+
+                     alt="Permanent eyeliner treatment"
+
+                     loading="lazy">
+
+            </div>
+
+            <div class="card-content">
+
+                <h3>Eyes</h3>
+
+                <p>Effortlessly enhanced eyes.</p>
+
+                <span class="card-link">
+
+                    Discover More
+
+                </span>
+
+            </div>
+
+        </a>
+
+        <!-- SCALP MICROPIGMENTATION -->
+
+        <a href="https://wa.me/447550012000"
+
+           class="card">
+
+            <div class="card-image">
+
+                <div class="image-placeholder">
+
+                    Scalp Micropigmentation
+
+                </div>
+
+            </div>
+
+            <div class="card-content">
+
+                <h3>Scalp Micropigmentation</h3>
+
+                <p>Natural-looking hair density.</p>
+
+                <span class="card-link">
+
+                    Enquire Now
+
+                </span>
+
+            </div>
+
+        </a>
+
+        <!-- ADVANCED CHEMICAL REMOVAL -->
+
+        <a href="https://wa.me/447550012000"
+
+           class="card">
+
+            <div class="card-image">
+
+                <div class="image-placeholder">
+
+                    Advanced Chemical Removal
+
+                </div>
+
+            </div>
+
+            <div class="card-content">
+
+                <h3>Advanced Chemical Removal</h3>
+
+                <p>Specialist pigment correction.</p>
+
+                <span class="card-link">
+
+                    Enquire Now
+
+                </span>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
 
 <!-- ABOUT -->
 
-<div class="section about-section" id="about">
+<section class="section about-section" id="about">
 
-  <div class="about-container">
+    <div class="about-container">
 
-    <div class="about-image">
+        <div class="about-image">
 
-      <img src="about.jpg" alt="Pigmentica Artist">
+            <img src="about.jpg"
+
+                 alt="Pigmentica Artist"
+
+                 loading="lazy">
+
+        </div>
+
+        <div class="about-text">
+
+            <h2>About Pigmentica</h2>
+
+            <p>
+
+                At Pigmentica, semi-permanent makeup
+
+                is approached as a refined art — where
+
+                precision, elegance, and individuality
+
+                come together to enhance your natural beauty.
+
+            </p>
+
+            <p>
+
+                <strong>Passion</strong><br>
+
+                Driven by a deep passion for beauty and
+
+                artistry, each treatment is performed
+
+                with meticulous care and an eye for perfection.
+
+            </p>
+
+            <p>
+
+                <strong>Vision</strong><br>
+
+                To redefine modern beauty through soft,
+
+                natural enhancements that elevate confidence.
+
+            </p>
+
+            <p>
+
+                <strong>Mission</strong><br>
+
+                To deliver personalised, high-end results
+
+                using advanced techniques and premium pigments.
+
+            </p>
+
+        </div>
 
     </div>
 
-    <div class="about-text">
-
-  <h2 class="gold-text">About Pigmentica</h2>
-
-      <p>
-
-      At Pigmentica, semi-permanent makeup is approached as a refined art — where precision, elegance, and individuality come together to enhance your natural beauty.
-
-      </p>
-
-      <p><strong>Passion</strong><br>
-
-      Driven by a deep passion for beauty and artistry, each treatment is performed with meticulous care and an eye for perfection.
-
-      </p>
-
-      <p><strong>Vision</strong><br>
-
-      To redefine modern beauty through soft, natural enhancements that elevate confidence.
-
-      </p>
-
-      <p><strong>Mission</strong><br>
-
-      To deliver personalised, high-end results using advanced techniques and premium pigments.
-
-      </p>
-
-    </div>
-
-  </div>
-
-</div>
+</section>
 
 <!-- PRICES -->
 
-<div class="section" id="prices">
+<section class="section prices-section" id="prices">
 
-   <h2 class="gold-text">Prices</h2>
+    <p class="section-label">
 
-   <p style="text-align:center;">Contact us for pricing.</p>
+        Your Personalised Beauty Journey
 
-</div>
+    </p>
+
+    <h2>Treatment Prices</h2>
+
+    <div class="gold-divider">
+
+        <span>◆</span>
+
+    </div>
+
+    <p>
+
+        Contact us for pricing and personalised
+
+        treatment recommendations.
+
+    </p>
+
+    <a href="https://wa.me/447550012000"
+
+       class="consult-btn">
+
+        Enquire About Prices
+
+    </a>
+
+</section>
+
+<!-- CONSULTATION -->
+
+<section class="consultation-section">
+
+    <h2>Your Beauty. Your Confidence.</h2>
+
+    <p>
+
+        Discover a personalised approach to permanent
+
+        makeup and micropigmentation. Begin your journey
+
+        with a complimentary private consultation.
+
+    </p>
+
+    <a href="https://wa.me/447550012000"
+
+       class="consult-btn">
+
+        Book Free Consultation
+
+    </a>
+
+</section>
 
 <!-- FOOTER -->
 
-<div class="footer" id="contact">
+<footer class="footer" id="contact">
 
-  <div class="footer-container">
+    <div class="footer-container">
 
-    <!-- ADDRESS -->
+        <!-- ADDRESS -->
 
-    <div class="footer-col">
+        <div class="footer-col">
 
-      <h3 class="gold-text">Address</h3>
+            <h3>Visit Pigmentica</h3>
 
-      <p>1b Headlands</p>
+            <p>1b Headlands</p>
 
-      <p>Kettering, Northamptonshire</p>
+            <p>Kettering, Northamptonshire</p>
 
-      <p>NN15 7ER</p>
+            <p>NN15 7ER</p>
 
-      <a href="https://www.google.com/maps?q=1b+Headlands+Kettering+NN15+7ER" target="_blank">
+            <iframe
 
-        <iframe
+                src="https://www.google.com/maps?q=1b+Headlands+Kettering+NN15+7ER&output=embed"
 
-          src="https://www.google.com/maps?q=1b+Headlands+Kettering+NN15+7ER&output=embed"
+                title="Pigmentica location"
 
-          width="100%"
+                loading="lazy">
 
-          height="180"
+            </iframe>
 
-          style="border-radius: 12px; margin-top: 15px;">
+            <p>
 
-        </iframe>
+                <a href="https://www.google.com/maps?q=1b+Headlands+Kettering+NN15+7ER"
 
-      </a>
+                   target="_blank"
+
+                   rel="noopener noreferrer">
+
+                    Get Directions
+
+                </a>
+
+            </p>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="footer-col">
+
+            <h3>Get in Touch</h3>
+
+            <p>
+
+                <a href="tel:07550012000">
+
+                    07550 012000
+
+                </a>
+
+            </p>
+
+            <p>
+
+                <a href="mailto:info@pigmentica.uk">
+
+                    info@pigmentica.uk
+
+                </a>
+
+            </p>
+
+            <div class="socials">
+
+                <a href="https://www.instagram.com/pigmentica.uk"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer">
+
+                    <img src="instagram.png"
+
+                         alt="Pigmentica Instagram">
+
+                </a>
+
+                <a href="https://www.facebook.com/Pigmentica/"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer">
+
+                    <img src="facebook.png"
+
+                         alt="Pigmentica Facebook">
+
+                </a>
+
+            </div>
+
+            <div class="qr-section">
+
+                <img src="qr.png"
+
+                     class="qr-code"
+
+                     alt="Pigmentica QR code"
+
+                     loading="lazy">
+
+            </div>
+
+        </div>
 
     </div>
 
-    <!-- CONTACT -->
+    <div class="footer-bottom">
 
-    <div class="footer-col">
-
-      <h3 class="gold-text">Contact</h3>
-
-      <p>📞 <a href="tel:07550012000" style="color:gold;">07550 012000</a></p>
-
-      <p>✉️ info@pigmentica.uk</p>
-
-      <div class="socials">
-
-        <a href="https://www.instagram.com/pigmentica.uk" target="_blank">
-
-          <img src="instagram.png">
-
-        </a>
-
-        <a href="https://www.facebook.com/Pigmentica/" target="_blank">
-
-          <img src="facebook.png">
-
-        </a>
-
-      </div>
-
-      <div class="qr-section">
-
-        <img src="qr.png" class="qr-code">
-
-      </div>
+        © 2026 Pigmentica. All Rights Reserved.
 
     </div>
 
-  </div>
-
-  <!-- COPYRIGHT -->
-
-  <div class="footer-bottom">
-
-    © 2025 Pigmentica. All Rights Reserved.
-
-  </div>
-
-</div>
+</footer>
 
 </body>
 
