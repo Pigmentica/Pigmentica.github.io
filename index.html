@@ -429,7 +429,7 @@ h1, h2, h3 {
 
     overflow: hidden;
 
-    background: var(--burgundy);
+    background: #350E1C;
 
     flex-shrink: 0;
 
@@ -443,9 +443,41 @@ h1, h2, h3 {
 
     height: 100%;
 
-    object-fit: contain;
+    object-fit: cover;
 
-    object-position: center;
+    object-position: center top;
+
+}
+
+/* INDIVIDUAL IMAGE POSITIONING */
+
+.card img[src$="brows.jpg"] {
+
+    object-position: center 5%;
+
+}
+
+.card img[src$="lips.jpg"] {
+
+    object-position: center 15%;
+
+}
+
+.card img[src$="eyes.jpg"] {
+
+    object-position: center 10%;
+
+}
+
+.card img[src$="scalp.png"] {
+
+    object-position: center top;
+
+}
+
+.card img[src$="removal.png"] {
+
+    object-position: center center;
 
 }
 
