@@ -1,0 +1,2243 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced Chemical Removal | Pigmentica, Kettering</title>
+
+<meta name="description" content="Explore Hanafy advanced chemical removal for unwanted permanent makeup at Pigmentica in Kettering. Individual assessment, private consultation and £35 per session.">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@300;400;500;600&family=Oooh+Baby&display=swap" rel="stylesheet">
+
+<style>
+
+/* BRAND COLOURS */
+
+:root {
+
+    --burgundy: #350E1C;
+
+    --gold: #C9A66B;
+
+    --ivory: #F8F1E7;
+
+    --muted: #CBB6A0;
+
+    --panel: #471724;
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+    scroll-padding-top: 110px;
+
+    background: var(--burgundy);
+
+}
+
+body {
+
+    margin: 0;
+
+    background: var(--burgundy);
+
+    color: var(--ivory);
+
+    font: 400 14px/1.9 'Montserrat', sans-serif;
+
+}
+
+a {
+
+    color: var(--gold);
+
+}
+
+h1, h2, h3 {
+
+    font-family: 'Cormorant Garamond', Georgia, serif;
+
+    font-weight: 500;
+
+    color: var(--gold);
+
+    line-height: 1.15;
+
+    margin: 0;
+
+}
+
+h1 {
+
+    font-size: clamp(42px, 6.6vw, 82px);
+
+}
+
+h2 {
+
+    font-size: clamp(32px, 4.2vw, 49px);
+
+}
+
+h3 {
+
+    font-size: 28px;
+
+}
+
+p {
+
+    margin: 0 0 18px;
+
+}
+
+/* HEADER */
+
+.header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 28px;
+
+    padding: 18px 6%;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 20;
+
+    background: var(--burgundy);
+
+    border-bottom: 1px solid rgba(201,166,107,.3);
+
+}
+
+.logo img {
+
+    width: 85px;
+
+    border-radius: 50%;
+
+    display: block;
+
+}
+
+.menu {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 22px;
+
+}
+
+.menu > a {
+
+    color: var(--ivory);
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+}
+
+.menu > a:hover {
+
+    color: var(--gold);
+
+}
+
+/* BUTTONS */
+
+.actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+
+}
+
+.menu .actions {
+
+    flex-basis: 100%;
+
+}
+
+.btn {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    min-height: 46px;
+
+    padding: 12px 24px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 2px;
+
+    color: var(--gold);
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    letter-spacing: 1.4px;
+
+    text-transform: uppercase;
+
+    transition: background .25s, color .25s;
+
+}
+
+.btn:hover,
+
+.btn.primary {
+
+    background: var(--gold);
+
+    color: var(--burgundy);
+
+}
+
+.btn.primary:hover {
+
+    background: var(--ivory);
+
+}
+
+a:focus-visible,
+
+summary:focus-visible {
+
+    outline: 2px solid var(--ivory);
+
+    outline-offset: 4px;
+
+}
+
+/* GENERAL LAYOUT */
+
+main {
+
+    overflow: hidden;
+
+}
+
+.wrap {
+
+    width: min(1100px, 88%);
+
+    margin: auto;
+
+}
+
+.section {
+
+    border-top: 1px solid rgba(201,166,107,.22);
+
+    padding: 66px 0;
+
+}
+
+.center {
+
+    text-align: center;
+
+}
+
+.intro {
+
+    max-width: 790px;
+
+    margin: 0 auto 30px;
+
+}
+
+.intro h2 {
+
+    margin-bottom: 18px;
+
+}
+
+.divider {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    width: 160px;
+
+    margin: 24px auto;
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+}
+
+.divider::before,
+
+.divider::after {
+
+    content: "";
+
+    background: var(--gold);
+
+    height: 1px;
+
+    flex: 1;
+
+}
+
+/* HERO */
+
+.hero {
+
+    padding: 65px 0 75px;
+
+}
+
+.breadcrumb {
+
+    font-size: 11px;
+
+    letter-spacing: .4px;
+
+    color: var(--muted);
+
+    margin: 0 0 35px;
+
+}
+
+.breadcrumb a {
+
+    text-decoration: none;
+
+}
+
+.hero-grid {
+
+    display: grid;
+
+    grid-template-columns: 1.05fr .95fr;
+
+    align-items: center;
+
+    gap: clamp(28px, 6vw, 80px);
+
+}
+
+.hero-copy .actions {
+
+    justify-content: flex-start;
+
+    margin-top: 28px;
+
+}
+
+.tagline {
+
+    font-family: 'Oooh Baby', cursive;
+
+    font-size: clamp(30px, 4.2vw, 43px);
+
+    font-weight: 400;
+
+    line-height: 1.3;
+
+    color: var(--ivory);
+
+    margin: 22px 0;
+
+}
+
+.hero-price {
+
+    color: var(--gold);
+
+    font-size: 16px;
+
+    margin: 24px 0 0;
+
+}
+
+figure {
+
+    margin: 0;
+
+}
+
+.hero-image img {
+
+    display: block;
+
+    width: 100%;
+
+    height: auto;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 3px;
+
+}
+
+figcaption {
+
+    font-size: 10px;
+
+    text-align: center;
+
+    color: var(--muted);
+
+    margin: 9px 0 0;
+
+}
+
+/* TREATMENT INFORMATION */
+
+.concerns {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin-top: 34px;
+
+}
+
+.concern {
+
+    border: 1px solid rgba(201,166,107,.42);
+
+    border-radius: 3px;
+
+    padding: 26px 23px;
+
+    background: var(--panel);
+
+}
+
+.concern h3 {
+
+    margin-bottom: 13px;
+
+}
+
+.concern p {
+
+    margin: 0;
+
+    font-size: 13px;
+
+}
+
+/* HANAFY THREE-STAGE GALLERY */
+
+.hanafy-gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 20px;
+
+    margin: 35px auto 0;
+
+    align-items: stretch;
+
+}
+
+.hanafy-stage {
+
+    min-width: 0;
+
+    margin: 0;
+
+    background: var(--panel);
+
+    border: 1px solid rgba(201,166,107,.55);
+
+    border-radius: 3px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+
+.hanafy-photo {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    height: auto;
+
+    aspect-ratio: 3 / 4;
+
+    background: var(--ivory);
+
+    overflow: hidden;
+
+}
+
+.hanafy-photo img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+}
+
+.hanafy-photo:focus-visible {
+
+    outline: 3px solid var(--gold);
+
+    outline-offset: -4px;
+
+}
+
+.hanafy-stage figcaption {
+
+    margin: 0;
+
+    color: var(--ivory);
+
+    font-size: 12px;
+
+    line-height: 1.6;
+
+    padding: 18px 14px 20px;
+
+    text-align: center;
+
+}
+
+.hanafy-stage figcaption strong {
+
+    display: block;
+
+    font-family: 'Cormorant Garamond', Georgia, serif;
+
+    font-weight: 500;
+
+    font-size: 25px;
+
+    line-height: 1.2;
+
+    color: var(--gold);
+
+    margin: 0 0 7px;
+
+}
+
+.hanafy-stage-number {
+
+    display: block;
+
+    color: var(--gold);
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+
+}
+
+.hanafy-stage-description {
+
+    display: block;
+
+    font-size: 13px;
+
+    line-height: 1.75;
+
+}
+
+.hanafy-stage-timing {
+
+    display: block;
+
+    font-size: 11px;
+
+    margin-top: 10px;
+
+    font-style: italic;
+
+}
+
+.hanafy-gallery-note {
+
+    text-align: center;
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    max-width: 750px;
+
+    margin: 22px auto 0;
+
+}
+
+/* STAGE THREE FULL WIDTH */
+
+.hanafy-stage:last-child {
+
+    grid-column: 1 / -1;
+
+}
+
+.hanafy-stage:last-child .hanafy-photo {
+
+    aspect-ratio: auto;
+
+    height: auto;
+
+}
+
+.hanafy-stage:last-child .hanafy-photo img {
+
+    height: auto;
+
+}
+
+/* PERSONALISED JOURNEY */
+
+.steps {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    margin: 40px 0 0;
+
+}
+
+.step {
+
+    text-align: left;
+
+    border-top: 1px solid rgba(201,166,107,.55);
+
+    padding: 22px 0 0;
+
+}
+
+.step h3 {
+
+    margin-bottom: 12px;
+
+}
+
+.step p {
+
+    margin: 0;
+
+}
+
+/* PRICING */
+
+.price-panel {
+
+    display: grid;
+
+    grid-template-columns: 1.1fr .9fr;
+
+    gap: 40px;
+
+    align-items: center;
+
+    background: var(--panel);
+
+    border: 1px solid rgba(201,166,107,.55);
+
+    border-radius: 3px;
+
+    padding: clamp(24px, 5vw, 46px);
+
+}
+
+.price-panel .copy h2 {
+
+    margin-bottom: 15px;
+
+}
+
+.price-panel .copy p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+.price-box {
+
+    text-align: center;
+
+    border-left: 1px solid rgba(201,166,107,.35);
+
+    padding: 8px 0 8px 30px;
+
+}
+
+.price {
+
+    font-family: 'Cormorant Garamond', Georgia, serif;
+
+    color: var(--gold);
+
+    font-size: 65px;
+
+    line-height: 1;
+
+    margin: 0 0 8px;
+
+}
+
+.price-box p {
+
+    margin-bottom: 22px;
+
+}
+
+/* FREQUENTLY ASKED QUESTIONS */
+
+.faq {
+
+    max-width: 800px;
+
+    margin: 32px auto 0;
+
+}
+
+details {
+
+    border-bottom: 1px solid rgba(201,166,107,.32);
+
+    padding: 18px 0;
+
+}
+
+summary {
+
+    color: var(--gold);
+
+    font-family: 'Cormorant Garamond', Georgia, serif;
+
+    font-size: 25px;
+
+    line-height: 1.3;
+
+    cursor: pointer;
+
+    padding: 4px 0;
+
+}
+
+details p {
+
+    margin: 13px 0 0;
+
+    font-size: 13px;
+
+}
+
+/* FINAL CONSULTATION */
+
+.cta {
+
+    text-align: center;
+
+}
+
+.cta h2 {
+
+    margin-bottom: 20px;
+
+}
+
+.cta p {
+
+    max-width: 620px;
+
+    margin: 0 auto 26px;
+
+}
+
+/* FOOTER */
+
+.footer {
+
+    border-top: 1px solid rgba(201,166,107,.3);
+
+    padding: 44px 6% 24px;
+
+}
+
+.footer-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+.footer h3 {
+
+    margin-bottom: 16px;
+
+}
+
+.footer p {
+
+    font-size: 13px;
+
+    margin: 6px 0;
+
+}
+
+.footer a {
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+
+}
+
+.footer a:hover {
+
+    text-decoration: underline;
+
+}
+
+.footer-bottom {
+
+    text-align: center;
+
+    margin: 28px 0 0;
+
+    border-top: 1px solid rgba(201,166,107,.22);
+
+    padding-top: 18px;
+
+    color: #B5A08B;
+
+}
+
+.footer-bottom p {
+
+    font-size: 11px;
+
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .header {
+
+        position: relative;
+
+        flex-direction: column;
+
+        gap: 16px;
+
+        padding: 20px;
+
+    }
+
+    .logo img {
+
+        width: 70px;
+
+    }
+
+    .menu {
+
+        gap: 14px;
+
+    }
+
+    .menu > a {
+
+        font-size: 11px;
+
+    }
+
+    html {
+
+        scroll-padding-top: 20px;
+
+    }
+
+    .hero {
+
+        padding: 38px 0 52px;
+
+    }
+
+    .hero-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 28px;
+
+    }
+
+    .hero-copy {
+
+        text-align: center;
+
+    }
+
+    .hero-copy .actions {
+
+        justify-content: center;
+
+    }
+
+    .hero-image {
+
+        max-width: 520px;
+
+        margin: auto;
+
+    }
+
+    .section {
+
+        padding: 48px 0;
+
+    }
+
+    .concerns,
+
+    .steps {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+    }
+
+    .price-panel {
+
+        grid-template-columns: 1fr;
+
+        gap: 22px;
+
+        text-align: center;
+
+    }
+
+    .price-box {
+
+        border-left: 0;
+
+        border-top: 1px solid rgba(201,166,107,.35);
+
+        padding: 22px 0 0;
+
+    }
+
+    .hanafy-gallery {
+
+        gap: 18px;
+
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .wrap {
+
+        width: calc(100% - 40px);
+
+    }
+
+    .footer-grid {
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+    .actions {
+
+        gap: 12px;
+
+    }
+
+}
+
+@media (max-width: 540px) {
+
+    .actions {
+
+        flex-direction: column;
+
+        max-width: 320px;
+
+        margin-left: auto;
+
+        margin-right: auto;
+
+        width: 100%;
+
+    }
+
+    .actions .btn {
+
+        width: 100%;
+
+    }
+
+    .menu .actions {
+
+        flex-basis: 100%;
+
+    }
+
+    .hanafy-gallery {
+
+        grid-template-columns: 1fr;
+
+        max-width: 470px;
+
+    }
+
+    .hanafy-stage:last-child {
+
+        grid-column: auto;
+
+    }
+
+    .hanafy-photo {
+
+        height: auto;
+
+    }
+
+    .hanafy-photo img {
+
+        height: auto;
+
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+
+        scroll-behavior: auto;
+
+    }
+
+    *, *::before, *::after {
+
+        transition: none !important;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <a class="logo" href="index.html" aria-label="Pigmentica home">
+
+        <img src="logo.png" alt="Pigmentica logo">
+
+    </a>
+
+    <nav class="menu" aria-label="Main navigation">
+
+        <a href="index.html#about">About</a>
+
+        <a href="index.html#treatments">Treatments</a>
+
+        <a href="index.html#prices">Prices</a>
+
+        <a href="index.html#reviews">Reviews</a>
+
+        <a href="index.html#contact">Contact</a>
+
+        <div class="actions">
+
+            <a class="btn primary"
+
+               href="https://pigmentica.square.site/"
+
+               target="_blank"
+
+               rel="noopener noreferrer">
+
+                Book an Appointment
+
+            </a>
+
+            <a class="btn"
+
+               href="https://wa.me/447550012000">
+
+                Book Free Consultation
+
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="wrap">
+
+        <p class="breadcrumb">
+
+            <a href="index.html#treatments">
+
+                ← Back to Signature Treatments
+
+            </a>
+
+        </p>
+
+        <div class="hero-grid">
+
+            <div class="hero-copy">
+
+                <h1>Advanced Chemical Removal</h1>
+
+                <p class="tagline">
+
+                    A fresh start for your natural beauty.
+
+                </p>
+
+                <p>
+
+                    Discover a personalised, non-laser approach to
+
+                    unwanted permanent makeup using the professional
+
+                    Hanafy pigment removal system. Whether you wish
+
+                    to lighten old pigment or explore correction,
+
+                    your journey begins with an individual assessment.
+
+                </p>
+
+                <p class="hero-price">
+
+                    £35 per session · Complimentary consultation
+
+                </p>
+
+                <div class="actions">
+
+                    <a class="btn primary"
+
+                       href="https://wa.me/447550012000">
+
+                        Book Free Consultation
+
+                    </a>
+
+                    <a class="btn"
+
+                       href="#treatment-information">
+
+                        Explore the Treatment
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <figure class="hero-image">
+
+                <img src="removal.PNG"
+
+                     alt="Illustration of permanent makeup pigment removal"
+
+                     fetchpriority="high">
+
+                <figcaption>
+
+                    Illustration, not an actual treatment result.
+
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TREATMENT INFORMATION -->
+
+<section class="section" id="treatment-information">
+
+    <div class="wrap">
+
+        <div class="intro center">
+
+            <h2>When Permanent Makeup No Longer Feels Right</h2>
+
+            <div class="divider" aria-hidden="true">◆</div>
+
+            <p>
+
+                Every client and every previous treatment is
+
+                different. We begin by discussing your existing
+
+                pigment, your goals and whether chemical removal
+
+                or another approach is appropriate for you.
+
+            </p>
+
+        </div>
+
+        <div class="concerns">
+
+            <article class="concern">
+
+                <h3>Unwanted Colour</h3>
+
+                <p>
+
+                    Discuss concerns about old pigment that has
+
+                    changed in tone or no longer complements
+
+                    your features.
+
+                </p>
+
+            </article>
+
+            <article class="concern">
+
+                <h3>Previous Brow Work</h3>
+
+                <p>
+
+                    Explore your options if you are unhappy
+
+                    with the shape, colour or appearance of
+
+                    existing permanent eyebrow makeup.
+
+                </p>
+
+            </article>
+
+            <article class="concern">
+
+                <h3>Preparing for Correction</h3>
+
+                <p>
+
+                    Assess whether lightening existing pigment
+
+                    may be appropriate before considering a
+
+                    future permanent makeup treatment.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HOW CHEMICAL REMOVAL WORKS -->
+
+<section class="section" id="how-removal-works">
+
+    <div class="wrap">
+
+        <div class="intro center">
+
+            <h2>How Does Chemical Removal Work?</h2>
+
+            <div class="divider" aria-hidden="true">◆</div>
+
+            <p>
+
+                The treatment uses a professional PMU machine,
+
+                in a similar way to semi-permanent makeup.
+
+                However, instead of implanting new pigment,
+
+                a specialist Hanafy removal solution is
+
+                introduced into the treated skin.
+
+            </p>
+
+            <p>
+
+                The process is intended to help release unwanted
+
+                pigment towards the surface. As the skin heals,
+
+                some pigment may be shed with the naturally
+
+                forming crust or scab. It is important to allow
+
+                this to detach naturally without picking.
+
+            </p>
+
+            <p>
+
+                Unlike laser removal, where an immediate change
+
+                in pigment appearance may be visible, chemical
+
+                removal develops gradually during healing.
+
+                The initial result can be assessed around four
+
+                weeks after treatment, although full recovery
+
+                and further lightening may take longer.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- HANAFY THREE-STAGE TREATMENT GALLERY -->
+
+<section class="section"
+
+         id="hanafy-treatment-gallery"
+
+         aria-labelledby="hanafy-gallery-heading">
+
+    <div class="wrap">
+
+        <div class="intro center">
+
+            <h2 id="hanafy-gallery-heading">
+
+                The Three-Stage Hanafy Removal Process
+
+            </h2>
+
+            <div class="divider" aria-hidden="true">◆</div>
+
+            <p>
+
+                Hanafy is a professional range of solutions
+
+                developed for permanent makeup pigment removal.
+
+                Unlike laser treatment, chemical removal uses
+
+                specialist solutions introduced into the treated
+
+                skin to help lighten unwanted pigment as the
+
+                area heals.
+
+            </p>
+
+            <p>
+
+                The choice of formulation and treatment approach
+
+                depends on individual suitability, pigment
+
+                characteristics and skin condition. The original
+
+                photographs below show a Hanafy treatment at
+
+                Pigmentica at each stage.
+
+            </p>
+
+        </div>
+
+        <div class="hanafy-gallery">
+
+            <!-- STAGE ONE -->
+
+            <figure class="hanafy-stage">
+
+                <a class="hanafy-photo"
+
+                   href="IMG_6030.jpeg"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer"
+
+                   aria-label="View first solution photograph in full size">
+
+                    <img src="IMG_6030.jpeg"
+
+                         alt="Pigmentica Hanafy treatment, first solution"
+
+                         width="1152"
+
+                         height="1536"
+
+                         loading="lazy">
+
+                </a>
+
+                <figcaption>
+
+                    <span class="hanafy-stage-number">
+
+                        Stage 1
+
+                    </span>
+
+                    <strong>
+
+                        Mineral Remover No. 1
+
+                    </strong>
+
+                    <span class="hanafy-stage-description">
+
+                        An alkaline mineral formulation containing
+
+                        magnesium and zinc oxides, developed for
+
+                        professional pigment removal.
+
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+            <!-- STAGE TWO -->
+
+            <figure class="hanafy-stage">
+
+                <a class="hanafy-photo"
+
+                   href="IMG_6033.jpeg"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer"
+
+                   aria-label="View second solution photograph in full size">
+
+                    <img src="IMG_6033.jpeg"
+
+                         alt="Pigmentica Hanafy treatment, second solution"
+
+                         width="1152"
+
+                         height="1536"
+
+                         loading="lazy">
+
+                </a>
+
+                <figcaption>
+
+                    <span class="hanafy-stage-number">
+
+                        Stage 2
+
+                    </span>
+
+                    <strong>
+
+                        Acid Remover No. 2
+
+                    </strong>
+
+                    <span class="hanafy-stage-description">
+
+                        A formulation based on glycolic and
+
+                        lactic acids, designed for professional
+
+                        pigment lightening and removal.
+
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+            <!-- STAGE THREE FULL WIDTH -->
+
+            <figure class="hanafy-stage">
+
+                <a class="hanafy-photo"
+
+                   href="IMG_2464.jpeg"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer"
+
+                   aria-label="View photograph immediately after the third solution in full size">
+
+                    <img src="IMG_2464.jpeg"
+
+                         alt="Pigmentica Hanafy treatment immediately after the third solution"
+
+                         width="1010"
+
+                         height="370"
+
+                         loading="lazy">
+
+                </a>
+
+                <figcaption>
+
+                    <span class="hanafy-stage-number">
+
+                        Stage 3
+
+                    </span>
+
+                    <strong>
+
+                        Removal Activator
+
+                    </strong>
+
+                    <span class="hanafy-stage-description">
+
+                        A complementary salt-based solution
+
+                        that may be used as part of the Hanafy
+
+                        removal system.
+
+                    </span>
+
+                    <span class="hanafy-stage-timing">
+
+                        Photographed immediately after the
+
+                        third solution.
+
+                    </span>
+
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+        <p class="hanafy-gallery-note">
+
+            These original photographs show the treatment in
+
+            progress and its immediate appearance, not fully
+
+            healed results. Individual healing and pigment
+
+            lightening vary. Select a photograph to view it
+
+            in full size.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- PERSONALISED JOURNEY -->
+
+<section class="section">
+
+    <div class="wrap">
+
+        <div class="intro center">
+
+            <h2>Your Personalised Journey</h2>
+
+            <div class="divider" aria-hidden="true">◆</div>
+
+            <p>
+
+                Your comfort, informed choices and individual
+
+                needs are at the heart of every appointment.
+
+            </p>
+
+        </div>
+
+        <div class="steps">
+
+            <article class="step">
+
+                <h3>Private Consultation</h3>
+
+                <p>
+
+                    We discuss your treatment history, the area
+
+                    of concern, your health information,
+
+                    expectations and available options.
+
+                </p>
+
+            </article>
+
+            <article class="step">
+
+                <h3>Individual Assessment</h3>
+
+                <p>
+
+                    Suitability, the proposed method, possible
+
+                    complications and alternative approaches
+
+                    are discussed before any treatment is agreed.
+
+                </p>
+
+            </article>
+
+            <article class="step">
+
+                <h3>Care and Review</h3>
+
+                <p>
+
+                    If treatment is suitable and you choose to
+
+                    proceed, we discuss aftercare and review
+
+                    your progress before considering further
+
+                    sessions.
+
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TREATMENT PRICE -->
+
+<section class="section" id="removal-prices">
+
+    <div class="wrap">
+
+        <div class="price-panel">
+
+            <div class="copy">
+
+                <h2>Advanced Chemical Removal</h2>
+
+                <p>
+
+                    Pricing is per session. Your overall
+
+                    treatment plan and expected costs will
+
+                    be discussed during your complimentary
+
+                    private consultation.
+
+                </p>
+
+                <p>
+
+                    The number of sessions and achievable
+
+                    results vary. Complete pigment removal
+
+                    cannot be guaranteed.
+
+                </p>
+
+            </div>
+
+            <div class="price-box">
+
+                <p class="price">£35</p>
+
+                <p>Per session</p>
+
+                <a class="btn primary"
+
+                   href="https://wa.me/447550012000">
+
+                    Book Free Consultation
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FREQUENTLY ASKED QUESTIONS -->
+
+<section class="section">
+
+    <div class="wrap">
+
+        <div class="intro center">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="divider" aria-hidden="true">◆</div>
+
+        </div>
+
+        <div class="faq">
+
+            <details>
+
+                <summary>
+
+                    Is chemical removal suitable for everyone?
+
+                </summary>
+
+                <p>
+
+                    Chemical removal may be suitable for many
+
+                    people across all skin tones, including
+
+                    melanin-rich skin. Skin tone alone does
+
+                    not determine suitability. Both chemical
+
+                    and laser removal require individual
+
+                    assessment, as either method can cause
+
+                    changes in pigmentation or scarring.
+
+                    Your skin condition, treatment history
+
+                    and healing response will be considered
+
+                    during your consultation.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    How many sessions will I need?
+
+                </summary>
+
+                <p>
+
+                    There is no fixed number of sessions.
+
+                    Pigment depth, colour, previous treatments
+
+                    and individual healing can influence
+
+                    the outcome.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    How often do I need to have the sessions?
+
+                </summary>
+
+                <p>
+
+                    A review can take place around four weeks
+
+                    after chemical removal to assess the initial
+
+                    result and healing. Further treatment must
+
+                    wait until the skin is fully healed and the
+
+                    minimum interval specified by the Hanafy
+
+                    protocol has passed. Laser removal sessions
+
+                    may be spaced around 12 weeks apart,
+
+                    depending on the device, pigment and
+
+                    individual recovery.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    Will all of the old pigment disappear?
+
+                </summary>
+
+                <p>
+
+                    Complete removal cannot be promised.
+
+                    Non-laser methods may produce variable
+
+                    lightening, and some pigment may remain.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    How does this differ from laser removal?
+
+                </summary>
+
+                <p>
+
+                    Laser removal uses light energy to break
+
+                    down pigment particles, which the body
+
+                    gradually clears. An immediate visible
+
+                    change may occur, but the final result
+
+                    develops over time.
+
+                </p>
+
+                <p>
+
+                    Chemical removal uses a specialist solution
+
+                    introduced with a PMU machine; some pigment
+
+                    may be shed with the crust during healing.
+
+                    Initial chemical removal results are generally
+
+                    assessed around four weeks rather than
+
+                    immediately. Both methods require adequate
+
+                    healing time and individual assessment.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    Does the treatment hurt?
+
+                </summary>
+
+                <p>
+
+                    Some discomfort is possible and sensitivity
+
+                    varies between individuals. We will discuss
+
+                    comfort measures and what to expect during
+
+                    your consultation.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    What are the risks?
+
+                </summary>
+
+                <p>
+
+                    Non-laser pigment removal can cause skin
+
+                    damage, infection, scarring or changes in
+
+                    skin colour. We will discuss the specific
+
+                    risks of the proposed method and alternatives
+
+                    before any treatment. If you have concerns,
+
+                    seek advice from a qualified healthcare
+
+                    professional.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    Can I have new permanent makeup afterwards?
+
+                </summary>
+
+                <p>
+
+                    Any new treatment must be assessed separately
+
+                    once the area has recovered. The suitability
+
+                    and timing of future permanent makeup will
+
+                    depend on the condition of your skin and
+
+                    remaining pigment.
+
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+
+                    How do I look after the treated area?
+
+                </summary>
+
+                <p>
+
+                    Temporary redness, tenderness and crusting
+
+                    may occur. Avoid picking or scratching the
+
+                    area, soaking, steam and sun exposure while
+
+                    healing. Follow the individual aftercare
+
+                    instructions provided at your appointment.
+
+                    Seek medical advice if redness spreads,
+
+                    pain worsens or signs of infection develop.
+
+                </p>
+
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL CONSULTATION -->
+
+<section class="section cta">
+
+    <div class="wrap">
+
+        <h2>Your New Journey Starts Here</h2>
+
+        <p>
+
+            Visit Pigmentica, my private studio in Kettering,
+
+            for a complimentary consultation and a personal
+
+            discussion about your options.
+
+        </p>
+
+        <div class="actions">
+
+            <a class="btn primary"
+
+               href="https://wa.me/447550012000">
+
+                Book Free Consultation
+
+            </a>
+
+            <a class="btn"
+
+               href="https://pigmentica.square.site/"
+
+               target="_blank"
+
+               rel="noopener noreferrer">
+
+                Book an Appointment
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h3>Visit Pigmentica</h3>
+
+            <p>1b Headlands</p>
+
+            <p>Kettering, Northamptonshire</p>
+
+            <p>NN15 7ER</p>
+
+            <p>
+
+                <a href="https://www.google.com/maps?q=1b+Headlands+Kettering+NN15+7ER"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer">
+
+                    Get Directions
+
+                </a>
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Get in Touch</h3>
+
+            <p>
+
+                <a href="tel:07550012000">
+
+                    07550 012000
+
+                </a>
+
+            </p>
+
+            <p>
+
+                <a href="mailto:info@pigmentica.uk">
+
+                    info@pigmentica.uk
+
+                </a>
+
+            </p>
+
+            <p>
+
+                <a href="https://www.instagram.com/pigmentica.uk"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer">
+
+                    Instagram
+
+                </a>
+
+                ·
+
+                <a href="https://www.facebook.com/Pigmentica/"
+
+                   target="_blank"
+
+                   rel="noopener noreferrer">
+
+                    Facebook
+
+                </a>
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday – Friday: 9:30 am – 2:30 pm</p>
+
+            <p>Saturday: 8:00 am – 8:00 pm</p>
+
+            <p>Sunday: 8:00 am – 8:00 pm</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+
+            <a href="privacy.html">Privacy Policy</a>
+
+        </p>
+
+        <p>
+
+            &copy; 2026 Pigmentica Ltd. All Rights Reserved.
+
+        </p>
+
+        <p>
+
+            Registered in England and Wales |
+
+            Company No. 16899218
+
+        </p>
+
+        <p>
+
+            Registered Office: Room 3, 1b Headlands,
+
+            Kettering, Northamptonshire, NN15 7ER
+
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>
